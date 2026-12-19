@@ -232,16 +232,6 @@ joblib
 
 Please consider giving this repository a ⭐ on GitHub.
 
----
 
-## 👨‍💻 Author
 
-**Ayush Agarwal**
 
-Software Engineer | AI & Machine Learning Enthusiast
-
-GitHub: https://github.com/ayushagarwal13
-
-LinkedIn: *Add your LinkedIn profile here*
-
-Email: *ayush.techmail@gmail.com*
