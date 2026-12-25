@@ -183,38 +183,6 @@ Loan-Approval-Prediction/
 
 ---
 
-# ▶️ How to Run
-
-### Clone the repository
-
-```bash
-git clone https://github.com/ayushagarwal13/Loan-Approval-Prediction.git
-```
-
-### Navigate to the project directory
-
-```bash
-cd Loan-Approval-Prediction
-```
-
-### Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Run the notebook
-
-Open:
-
-```
-Loan_Approval_Prediction.ipynb
-```
-
-using Google Colab or Jupyter Notebook.
-
----
-
 # 📚 Libraries Used
 
 ```python
